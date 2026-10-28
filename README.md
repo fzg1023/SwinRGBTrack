@@ -4,7 +4,7 @@
 
 [Pretrained weights,models and results](https://pan.baidu.com/s/1luaTWQ1YzmU-EwEmX9uKzw?pwd=SWIN)
 
-[简体中文](./README_CN.md) ｜ **English**
+
 
 ---
 
