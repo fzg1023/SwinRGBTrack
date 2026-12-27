@@ -1,6 +1,6 @@
 # SwinRGBTrack
 
-**RGB-T object tracking: shared hierarchical representations + cross-modal adaptation within relation layers + post-encoder fusion**
+**Bidirectional prompts before attention and low-rank adaptation for visible–thermal tracking**
 
 [Pretrained weights,models and results](https://pan.baidu.com/s/1luaTWQ1YzmU-EwEmX9uKzw?pwd=SWIN)
 
